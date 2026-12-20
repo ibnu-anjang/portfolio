@@ -6,10 +6,10 @@
   <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS v4" />
-  <a href="https://ibnuportfolio.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live on Vercel" /></a>
+  <a href="https://ibnuportofolio.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live on Vercel" /></a>
 </p>
 
-Landing page portofolio + jasa freelance. Static, tanpa backend. `git push`, Vercel langsung jalan tanpa database atau env var. ([Live Demo](https://ibnuportfolio.vercel.app))
+Landing page portofolio + jasa freelance. Static, tanpa backend. `git push`, Vercel langsung jalan tanpa database atau env var. ([Live Demo](https://ibnuportofolio.vercel.app))
 
 ## Edit konten
 
